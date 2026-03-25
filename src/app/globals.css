@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --sky-red: #C10016;
+  --sky-dark: #1E1E1E;
+  --sky-light: #F5F5F5;
+  --sky-white: #FFFFFF;
+}
+
+@theme inline {
+  --color-sky-red: var(--sky-red);
+  --color-sky-dark: var(--sky-dark);
+  --color-sky-light: var(--sky-light);
+  --color-sky-white: var(--sky-white);
+  --color-background: var(--sky-white);
+  --color-foreground: var(--sky-dark);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--sky-white);
+  color: var(--sky-dark);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sky-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4c4c4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sky-red);
+}
+
+/* Focus ring utility */
+*:focus-visible {
+  outline: 2px solid var(--sky-red);
+  outline-offset: 2px;
+}

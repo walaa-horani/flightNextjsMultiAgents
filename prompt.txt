@@ -1,0 +1,13 @@
+"Orchestrate 4 sub-agents in parallel to build a comprehensive 'Sky-Pass' Flight Reservation System, deeply inspired by the premium look and feel of Turkish Airlines. Use Next.js 15 (App Router), Sanity.io, Stripe, and Clerk. Adhere to this shared technical architecture and premium design language to ensure seamless integration despite being siloed:
+
+Global Design Language (CRITICAL for all Agents): Use a primary Deep Red (#C10016), with White, Dark Gray (#1E1E1E), and Light Gray (#F5F5F5) for the palette. Focus on typography (use a sans-serif font like Inter) and clean, spacious spacing. Use Lucide-react for modern icons.
+
+Sub-agent 1 (Architect - The UI): Create a clean responsive Navbar with a multi-step search widget (Round-trip/One-way, Date Picker, Passengers) using a transparent or white background. Style the Hero section with a background image of Istanbul or a premium Turkish Airlines aircraft. Integrate Clerk for user auth.
+
+Sub-agent 2 (The Content Master - Sanity): Define a Sanity schema for 'Flights' in schemas/flight.ts. Include fields: airlineName (with a default value of 'Sky-Pass'), flightNumber, priceInCents (Number), origin, destination, departureTime, and a featuredImage (Asset). Write a GROQ query to fetch all flights.
+
+Sub-agent 3 (The Specialized Modules): Build a 'Destinations' grid component fetching city data (Image, Title, Description) from Sanity. Create a loyalty program section styled like 'Miles & Smiles'. Use dynamic pricing based on the dynamic date from the search widget.
+
+Sub-agent 4 (Payment & Service Expert): Set up a Stripe Checkout session in a Next.js Server Action. CRITICAL: Use the priceInCents from Sanity to ensure price integrity. Configure Resend to send a professional confirmation email (also branded red & white) upon a successful Stripe payment webhook.
+
+Team Goal: Ensure that the UI, the Database (Sanity), the Auth (Clerk), and the Payments (Stripe) are fully interrelated. Review each other's code to prevent 'Siloed' errors. Start by sharing a joint 'Project To-Do List' in the terminal."
